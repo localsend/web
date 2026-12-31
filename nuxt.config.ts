@@ -102,6 +102,12 @@ export default defineNuxtConfig({
         name: "Português",
       },
       {
+        code: "ru",
+        language: "ru-RU",
+        file: "ru.json",
+        name: "Русский",
+      },
+      {
         code: "sk",
         language: "sk-SK",
         file: "sk.json",
