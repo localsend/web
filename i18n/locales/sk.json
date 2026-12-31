@@ -19,6 +19,8 @@
     "enterAlias": "Zadajte meno",
     "enterPin": "Zadajte PIN",
     "progress": {
+      "total": "Celkom:",
+      "files": "Súbory:",
       "titleSending": "Odosielanie súborov...",
       "titleReceiving": "Prijímanie súborov..."
     }

@@ -18,6 +18,8 @@
     "enterAlias": "이름 입력",
     "enterPin": "PIN 입력",
     "progress": {
+      "total": "합계:",
+      "files": "파일:",
       "titleSending": "파일 전송중...",
       "titleReceiving": "파일 받는중..."
     }

@@ -19,6 +19,8 @@
     "enterAlias": "名前を入力",
     "enterPin": "PINを入力",
     "progress": {
+      "total": "合計：",
+      "files": "ファイル：",
       "titleSending": "ファイルを送信中...",
       "titleReceiving": "ファイルを受信中..."
     }

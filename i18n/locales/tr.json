@@ -19,6 +19,8 @@
     "enterAlias": "Ad girin",
     "enterPin": "PIN girin",
     "progress": {
+      "total": "Toplam:",
+      "files": "Dosyalar:",
       "titleSending": "Dosyalar gönderiliyor...",
       "titleReceiving": "Dosyalar alınıyor..."
     }

@@ -19,6 +19,8 @@
     "enterAlias": "Skriv inn navn",
     "enterPin": "Skriv inn PIN",
     "progress": {
+      "total": "Totalt:",
+      "files": "Filer:",
       "titleSending": "Sender filer...",
       "titleReceiving": "Mottar filer..."
     }

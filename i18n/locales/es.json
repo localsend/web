@@ -19,6 +19,8 @@
     "enterAlias": "Escribe tu nombre",
     "enterPin": "Escribe el PIN",
     "progress": {
+      "total": "Total:",
+      "files": "Archivos:",
       "titleSending": "Enviando archivos...",
       "titleReceiving": "Recibiendo archivos..."
     }
