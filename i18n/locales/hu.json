@@ -19,6 +19,8 @@
     "enterAlias": "Adj meg egy nevet:",
     "enterPin": "Adj meg egy PIN-kódot:",
     "progress": {
+      "total": "Összesen:",
+      "files": "Fájlok:",
       "titleSending": "Fájlok küldése folyamatban...",
       "titleReceiving": "Fájlok fogadása folyamatban..."
     }

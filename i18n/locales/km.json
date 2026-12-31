@@ -18,6 +18,8 @@
     "enterAlias": "សូមបញ្ចូលឈ្មោះ",
     "enterPin": "សូមបញ្ចូលលេខកូដ PIN",
     "progress": {
+      "total": "សរុប៖",
+      "files": "ឯកសារ៖",
       "titleSending": "កំពុងផ្ញើឯកសារ...",
       "titleReceiving": "កំពុងទទួលឯកសារ..."
     }
