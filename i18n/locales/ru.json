@@ -19,6 +19,8 @@
     "enterAlias": "Введите имя устройства",
     "enterPin": "Введите PIN-код",
     "progress": {
+      "total": "Всего:",
+      "files": "Файлы:",
       "titleSending": "Отправка файлов…",
       "titleReceiving": "Получение файлов…"
     }
